@@ -1,0 +1,109 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_brand",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_numberOfDoors",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "brand",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "description",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "numberOfDoors",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"inheritance/car.sol": "car"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"inheritance/car.sol": {
+			"keccak256": "0x2504fc1dfb2a4d32ca78376104ba1b578871c5fe761555a139b4ad05d3fa522b",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://4d55ca5c4d29e1cdf2032f0ab2051d30cc55488609a43c57ce2fe03a612e99b1",
+				"dweb:/ipfs/QmYTZhrtnTX1kv2PmGDDipPBkDxCn1VkiJRphjnxuLh9fQ"
+			]
+		},
+		"inheritance/vehicle.sol": {
+			"keccak256": "0x3acf8aace6f9f63d15a285a2e518c3322a7628c0de3beb479fcdaf72a4a4b6b2",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://cd7f667a440a4088058b0154ac965fad214bde365571f5b4ae2b7626132f076b",
+				"dweb:/ipfs/Qmc2qBmc8tFLLaNfi3uKFhazA2xjY5ngVj4bRFzTXKSDRd"
+			]
+		}
+	},
+	"version": 1
+}

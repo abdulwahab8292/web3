@@ -1,0 +1,64 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "getPerson",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"struct/struct.sol": "PersonContract"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"struct/struct.sol": {
+			"keccak256": "0x309aeeb5e4287560874810e2581fa7f0e05ac4ffc3580a2f864f530e2c2a4b60",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://a0452049b7040cb3de8e136a186a02a91b72262ec9062d1edc866ed95880e06f",
+				"dweb:/ipfs/QmV3dDX8d48FQV4Z6mt2yLkkohQw2HmgDLiPHm9K4pwpq5"
+			]
+		}
+	},
+	"version": 1
+}

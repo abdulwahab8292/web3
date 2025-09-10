@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    /* File Structure */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* Language & Module System */
+    "target": "ES2022",                 // latest stable Node features
+    "module": "NodeNext",               // Node.js ESM support
+    "moduleResolution": "NodeNext",     // required with module=NodeNext
+    "esModuleInterop": true,            // makes commonjs/esm interop easier
+    "allowSyntheticDefaultImports": true,
+
+    /* Type Support */
+    "lib": ["ES2022"],                  // only modern ECMAScript
+    "types": ["node"],                  // enable Node.js types
+    "skipLibCheck": true,               // faster builds
+
+    /* Source Maps */
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    /* Strictness */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    /* Extra Safety (Optional, good for backend) */
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": false         // set to true if you want strict cleanup
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist"]
+}
